@@ -83,9 +83,9 @@ Go&nbsp;+&nbsp;React web panel for XKeen/Xray on Keenetic routers — subscripti
 #### [Nimbus](https://github.com/Dearonski/Nimbus)
 
 <a href="https://github.com/Dearonski/Nimbus"><img src="https://img.shields.io/github/stars/Dearonski/Nimbus?style=flat-square&labelColor=0d1117&color=4E0AF2&logo=github&logoColor=white" alt="stars" /></a>
-<img src="https://img.shields.io/badge/Swift_6-work_in_progress-161b22?style=flat-square&labelColor=0d1117&logo=swift&logoColor=F05138" alt="work in progress" />
+<a href="https://github.com/Dearonski/Nimbus/releases"><img src="https://img.shields.io/github/v/release/Dearonski/Nimbus?style=flat-square&labelColor=0d1117&color=161b22&logo=swift&logoColor=F05138" alt="release" /></a>
 
-Native macOS SoundCloud client in SwiftUI — drag-and-drop queue, menu-bar mini-player, system Now&nbsp;Playing.
+Native macOS SoundCloud client in SwiftUI — gapless playback, a drag-and-drop queue, the waveform with its comments, system Now&nbsp;Playing.
 
 </td>
 </tr>
